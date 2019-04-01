@@ -1,1 +1,1 @@
--[My Tickets on Trac](https://core.trac.wordpress.org/my-tickets)
+- [My Tickets on Trac](https://core.trac.wordpress.org/my-tickets)
